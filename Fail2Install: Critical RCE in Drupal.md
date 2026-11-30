@@ -1,5 +1,6 @@
 # Fail2Install: Critical RCE vulnerability in the Drupal core
 
+
 CVE-2026-132165 (also known as Fail2Install) is a critical remote code execution (RCE) vulnerability in the Drupal core installer with a CVSS score of 9.8. The flaw allows unauthenticated, anonymous attackers to force a live Drupal site back into its initial installation state, enabling them to hijack the database configuration, take over the administrator account, or execute arbitrary PHP code. Exploitation in the wild was detected as early as November 19, 2026, prompting CISA to add the vulnerability to its Known Exploited Vulnerabilities (KEV) catalog on November 24, 2026.
 
 
@@ -39,4 +40,4 @@ For EOL installations that cannot be patched immediately, or as a general defens
 Require local
 </Files>
 ```
-
+Source: https://www.drupal.org/sa-core-2026-019 
